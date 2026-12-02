@@ -289,6 +289,11 @@ mark { color: white; background: var(--red); padding: .015em .12em 0; }
 #booking-form label:focus-within { color: #a50910; }
 #booking-form :is(input, textarea):focus-visible { outline: 2px solid #a50910; outline-offset: 1px; }
 #booking-form textarea { resize: vertical; }
+#booking-form .form-consent { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 12px; min-height: 44px; padding-block: 8px; line-height: 1.5; font-weight: 500; cursor: pointer; }
+#booking-form .form-consent input { width: 22px; height: 22px; min-height: 0; margin: 1px 0 0; padding: 0; accent-color: #a50910; }
+#booking-form .form-consent span { color: inherit; }
+#booking-form .form-consent a, #booking-form .form-note a { color: #a50910; text-underline-offset: .2em; }
+#booking-form .form-consent a:hover, #booking-form .form-note a:hover { color: var(--night); }
 #booking-form .button { grid-column: 1 / -1; justify-self: start; }
 .form-note { color: #493e3e; font-size: .875rem; }
 #form-status:empty { display: none; }
@@ -305,6 +310,10 @@ mark { color: white; background: var(--red); padding: .015em .12em 0; }
 .contact-link:hover { text-decoration: underline; }
 .footer-credit { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: .8125rem; text-underline-offset: .24em; }
 .footer-credit:hover { color: var(--ink); }
+.footer-operator { margin-top: 12px; color: var(--muted); font-size: .8125rem; line-height: 1.6; }
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; max-width: 850px; }
+.footer-legal a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .2em; font-size: .8125rem; }
+.footer-legal a:hover { color: white; }
 .mobile-menu .socials { justify-content: flex-start; }
 
 .viewer { position: fixed; inset: 0; margin: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; padding: 72px 78px 42px; border: 0; background: var(--night); color: var(--ink); overscroll-behavior: contain; }
@@ -392,6 +401,9 @@ mark { color: white; background: var(--red); padding: .015em .12em 0; }
   .booking-panel { padding: 24px 0 0; border-top: 1px solid var(--line); color-scheme: dark; color: var(--ink); }
   #booking-form label span, #booking-form label:focus-within { color: var(--ink); }
   #booking-form input, #booking-form textarea { background: #202020; border-bottom-color: #898989; color: var(--ink); caret-color: var(--ink); }
+  #booking-form .form-consent input { accent-color: var(--red); }
+  #booking-form .form-consent a, #booking-form .form-note a { color: var(--ink); }
+  #booking-form .form-consent a:hover, #booking-form .form-note a:hover { color: white; }
   .form-note { color: var(--muted); }
   .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; }
   .shot { aspect-ratio: 1.3; }

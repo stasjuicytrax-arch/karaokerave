@@ -11,6 +11,7 @@ bookingForm.addEventListener('input', event => {
 bookingForm.addEventListener('submit', async event => {
   event.preventDefault();
   if (submitButton.disabled) return;
+  if (!bookingForm.reportValidity()) return;
 
   const { name, phone, date, comment, site } = Object.fromEntries(new FormData(bookingForm));
   const fields = bookingForm.elements;
@@ -47,6 +48,8 @@ bookingForm.addEventListener('submit', async event => {
         form_name: 'Заказать Караоке Рейв',
         message: lines.join('\n'),
         page_url: `${location.origin}${location.pathname}#booking`,
+        consent: fields.consent.checked,
+        consent_version: fields.consent_version.value,
       }),
       signal: controller.signal,
     });
